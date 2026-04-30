@@ -1,0 +1,29 @@
+# Hardhat files/folders
+artifacts/
+cache/
+*.log
+node_modules/
+dist/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Deployment info
+deployments.json
+
+# Backend build
+backend/dist/
+backend/node_modules/
